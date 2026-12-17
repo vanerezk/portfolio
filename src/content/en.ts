@@ -107,6 +107,21 @@ export const en: Dictionary = {
         links: [{ label: "Visit the site", href: "https://veravercel.vercel.app/en/" }],
       },
       {
+        id: "probond",
+        title: "Probond Architectural · website redesign",
+        year: "2026",
+        kind: "client",
+        summary:
+          "Visual redesign of the website for an Australian construction products brand serving architects, designers and builders, to make it feel high-end ahead of launch.",
+        problem:
+          "The site was already built on WordPress with ACF Pro, with every page and feature in place, but it didn't look as premium as the brand. It needed to feel architect-ready without a rebuild, without breaking the custom theme, and on a fixed launch date.",
+        solution:
+          "Design polish on top of the existing theme: type scale, colour, spacing, imagery treatment and hierarchy, plus a consistent design system (buttons, cards, components) applied through global settings. Tuned for desktop, tablet and mobile, with the final copy in place and clear notes so the team can maintain it.",
+        stack: ["WordPress", "ACF Pro", "CSS", "Responsive design"],
+        metrics: [],
+        links: [{ label: "View site", href: "https://www.probondarchitectural.com.au" }],
+      },
+      {
         id: "az-listing-media",
         title: "AZ Listing Media",
         year: "2026",
@@ -199,36 +214,25 @@ export const en: Dictionary = {
         period: "2026 — now",
         company: "Freelance",
         role: "Fullstack development",
-        points: ["Custom websites and systems for clients such as VERA and AZ Listing Media."],
+        points: ["Custom websites and systems for clients such as VERA, AZ Listing Media and Probond Architectural."],
       },
       {
         period: "Jan 2026 — Jun 2026",
         company: "Alamaula",
         role: "Software Engineer (Full-Stack)",
-        points: [
-          "Frontend architecture and service consumption for high-traffic platforms: 25% faster execution and rendering.",
-          "Integrated complex REST APIs and global state management to keep data consistent.",
-          "Full development lifecycle in Agile teams, with continuous integration and deployment (CI/CD).",
-        ],
+        points: ["Frontend architecture for high-traffic platforms: 25% faster execution and rendering."],
       },
       {
         period: "Apr 2024 — Dec 2025",
         company: "AZListings",
         role: "Software Engineer (Full-Stack)",
-        points: [
-          "Led the full product lifecycle: data modelling, Node.js backend and production deployment.",
-          "Scalable services and APIs with reliable data sync, security and system integrity.",
-          "Architecture decisions focused on efficiency, scalability and reducing technical debt.",
-        ],
+        points: ["Led the full product lifecycle, from data modelling and a Node.js backend to production."],
       },
       {
         period: "Mar 2022 — Apr 2023",
         company: "Motolike",
         role: "Systems & Support Engineer",
-        points: [
-          "Corporate systems and network infrastructure (Cisco, routing, switching).",
-          "Automated backups and a disaster recovery plan.",
-        ],
+        points: ["Corporate systems and network infrastructure, with automated backups and disaster recovery."],
       },
     ],
     educationLabel: "Education",

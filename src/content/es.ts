@@ -107,6 +107,21 @@ export const es: Dictionary = {
         links: [{ label: "Ver la web", href: "https://veravercel.vercel.app" }],
       },
       {
+        id: "probond",
+        title: "Probond Architectural · rediseño web",
+        year: "2026",
+        kind: "client",
+        summary:
+          "Rediseño visual de la web de una marca australiana de productos de construcción para arquitectos, diseñadores y constructores, para que se viera de alta gama antes del lanzamiento.",
+        problem:
+          "La web ya estaba construida en WordPress con ACF Pro, con todas sus páginas y funciones, pero no transmitía el nivel de la marca. Había que hacerla premium, lista para arquitectos, sin rehacerla ni romper el tema a medida, y con fecha de lanzamiento cerrada.",
+        solution:
+          "Pulido del diseño sobre el tema existente: escala tipográfica, color, espaciado, tratamiento de imágenes y jerarquía, más un sistema de diseño coherente (botones, tarjetas, componentes) aplicado desde los ajustes globales. Adaptado a escritorio, tablet y móvil, con la copia final insertada y notas claras para que el equipo lo mantenga.",
+        stack: ["WordPress", "ACF Pro", "CSS", "Diseño responsive"],
+        metrics: [],
+        links: [{ label: "Ver la web", href: "https://www.probondarchitectural.com.au" }],
+      },
+      {
         id: "az-listing-media",
         title: "AZ Listing Media",
         year: "2026",
@@ -200,36 +215,25 @@ export const es: Dictionary = {
         period: "2026 — hoy",
         company: "Freelance",
         role: "Desarrollo fullstack",
-        points: ["Webs y sistemas a medida para clientes, como VERA y AZ Listing Media."],
+        points: ["Webs y sistemas a medida para clientes, como VERA, AZ Listing Media y Probond Architectural."],
       },
       {
         period: "Ene 2026 — jun 2026",
         company: "Alamaula",
         role: "Software Engineer (Full-Stack)",
-        points: [
-          "Arquitectura frontend y consumo de servicios en plataformas con mucho tráfico: un 25 % menos de tiempo de ejecución y render.",
-          "Integración de APIs REST complejas y gestión de estado global para mantener los datos consistentes.",
-          "Ciclo completo en equipos Agile, con integración y despliegue continuos (CI/CD).",
-        ],
+        points: ["Arquitectura frontend en plataformas con mucho tráfico: un 25 % menos de tiempo de ejecución y render."],
       },
       {
         period: "Abr 2024 — dic 2025",
         company: "AZListings",
         role: "Software Engineer (Full-Stack)",
-        points: [
-          "Lideré el ciclo completo del producto: modelado de datos, backend en Node.js y despliegue en producción.",
-          "Servicios y APIs escalables, con sincronización de datos, seguridad e integridad del sistema.",
-          "Decisiones de arquitectura orientadas a la eficiencia, la escalabilidad y a reducir la deuda técnica.",
-        ],
+        points: ["Lideré el ciclo completo del producto, del modelado de datos y el backend en Node.js hasta producción."],
       },
       {
         period: "Mar 2022 — abr 2023",
         company: "Motolike",
         role: "Systems & Support Engineer",
-        points: [
-          "Infraestructura de sistemas y redes corporativas (Cisco, routing, switching).",
-          "Copias de seguridad automáticas y plan de recuperación ante desastres.",
-        ],
+        points: ["Infraestructura de sistemas y redes corporativas, con copias de seguridad y plan de recuperación."],
       },
     ],
     educationLabel: "Formación",
